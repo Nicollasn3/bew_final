@@ -1,0 +1,8 @@
+.env
+.DS_Store
+data/
+data_md/
+output/
+progress.json
+__pycache__/
+*.pyc
